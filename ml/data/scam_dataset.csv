@@ -1,0 +1,171 @@
+text,label,category,language
+"URGENT: Your SBI YONO account will be blocked today. Complete PAN KYC immediately at http://sbi-kyc-update.xyz/verify or call 9876543210.",1,fake_kyc,en
+"Dear Customer, your HDFC bank account is suspended due to incomplete KYC. Update Aadhaar now via https://hdfc-verify-kyc.top to avoid freeze.",1,fake_kyc,en
+"Congratulations! You have won Rs 25,00,000 in KBC Jio Lucky Draw 2026. Pay Rs 4,500 processing fee to claim prize via UPI lotterywinner@okaxis.",1,lottery_scam,en
+"ALERT: Your electricity power will be disconnected tonight at 9:30 PM because previous bill is not updated. Call officer immediately at +91 9811223344.",1,impersonation,en
+"FedEx Express: Your parcel containing illegal items is seized by Mumbai Customs. Press 1 or call +91 9988776655 to avoid arrest warrant.",1,impersonation,en
+"TRAI Notice: Your mobile number will be deactivated within 2 hours due to abnormal usage. Verify identity immediately at http://trai-support-help.click",1,impersonation,en
+"Work from home part-time job! Earn Rs 3,000 to Rs 8,000 daily by liking YouTube videos and completing Telegram tasks. Message HR on WhatsApp 9123456789.",1,job_scam,en
+"Pre-approved instant personal loan of Rs 5,00,000 in 5 minutes with zero documents! Pay Rs 1,499 registration fee to unlock disbursal.",1,loan_scam,en
+"You received a PhonePe Cashback of Rs 4,999! Click http://phonepe-reward-claim.buzz and enter your UPI PIN to receive money in your bank.",1,upi_collect_scam,en
+"Accept the Google Pay collect request of Rs 2,500 and enter your UPI PIN to receive your OLX product advance payment immediately.",1,upi_collect_scam,en
+"Income Tax Dept: A tax refund of Rs 18,450 is approved. Submit bank details and CVV within 24 hours at https://incometax-refund-in.xyz",1,phishing,en
+"Netflix: Your last payment failed. Your membership will be cancelled unless you update your debit card details at http://netflix-billing-renew.info",1,phishing,en
+"Amazon Lucky Spin: You won an iPhone 16 Pro! Claim within 10 minutes by paying Rs 199 shipping via upi://pay?pa=winnerprize@ybl&pn=AmazonGift&am=199",1,lottery_scam,en
+"Dear user, your Paytm Wallet KYC has expired. Download AnyDesk or TeamViewer and share the 9-digit code with our executive 8877665544.",1,remote_access_scam,en
+"Hi Mom, my phone fell in water and I am texting from a friend's number. Need Rs 15,000 urgently for hospital bill, please send to 9820112233@paytm.",1,impersonation,en
+"SEBI-registered VIP stock tips group: Guaranteed 300% profit in intraday trading! Join with Rs 10,000 minimum deposit today.",1,investment_scam,en
+"Your Aadhaar card has been misused in a money laundering case. Stay on video call for digital arrest verification with CBI officer.",1,impersonation,en
+"ICICI Bank Warning: Unauthorized transaction of Rs 49,999 detected. If not you, click http://icici-cancel-tx.tk immediately to block.",1,phishing,en
+"Dear merchant, your Google Business profile is suspended. Pay Rs 2,999 verification fee within 1 hour or listing will be deleted permanently.",1,impersonation,en
+"Free 84-day Jio recharge offer for all Indian citizens! Share with 10 WhatsApp groups and enter OTP on https://jio-free-offer.xyz",1,phishing,en
+"Your Flipkart order refund of Rs 1,299 is pending. Open the UPI collect request sent to your app and type your PIN to credit refund.",1,upi_collect_scam,en
+"Urgent: Your Demat account will be frozen by CDSL. Click http://cdsl-kyc-portal.online to re-verify your PAN and bank password.",1,fake_kyc,en
+"Congratulations! Selected for Amazon Data Entry remote job, salary Rs 45,000/month. Pay Rs 999 refundable security deposit for laptop delivery.",1,job_scam,en
+"WhatsApp Support: Your account was reported and will be banned in 24 hours. Send the 6-digit verification SMS code you just received.",1,account_takeover,en
+"Dear customer, reward points worth Rs 9,850 are expiring tonight! Redeem cash now at http://axis-rewards-redeem.top/claim",1,phishing,en
+"PM Kisan Yojana bonus Rs 6,000 credited! Verify your bank account and ATM PIN at http://pmkisan-bonus-claim.xyz to release funds.",1,phishing,en
+"Customs Duty Pending: Your international gift parcel is held at Delhi Airport. Transfer Rs 7,500 clearance fee to customsclear@oksbi immediately.",1,impersonation,en
+"Crypto doubling scheme! Invest 0.05 BTC or Rs 20,000 and get double returns in 48 hours guaranteed. Limited slots left.",1,investment_scam,en
+"Your FASTag is blacklisted due to low balance. Update immediately via http://fastag-nhai-update.click or pay double toll.",1,phishing,en
+"Kotak Mahindra Bank: Update your mobile banking MPIN now at http://kotak-mpin-reset.xyz else netbanking will stop working today.",1,fake_kyc,en
+"Aapka SBI bank account KYC pending hai, aaj raat 12 baje block ho jayega. Turant link par click karein http://sbi-kyc-fast.xyz aur PAN update karein.",1,fake_kyc,hinglish
+"Badhai ho! Aapne Jio KBC lottery mein 25 lakh rupaye jeete hain. Prize paane ke liye abhi Rs 3,500 processing fee bhejein 9811002233@ybl par.",1,lottery_scam,hinglish
+"Bijli vibhag notice: Aapka pichle mahine ka electricity bill update nahi hua hai, aaj raat 9 baje light kat di jayegi. Turant call karein 9876012345.",1,impersonation,hinglish
+"Bhai emergency hai mera accident ho gaya hai hospital mein hun, please abhi 10000 rupaye GPay kar de is number par, shaam ko wapas kar dunga.",1,impersonation,hinglish
+"Ghar baithe roz 2000 se 5000 kamayein! Sirf YouTube video like aur subscribe karna hai. Abhi WhatsApp karein 9988112233 par.",1,job_scam,hinglish
+"Aapko PhonePe par Rs 2,499 ka cashback mila hai! Cashback bank mein lene ke liye request accept karke apna UPI PIN daalein.",1,upi_collect_scam,hinglish
+"Sir aapka Flipkart refund approve ho gaya hai, maine ek QR code bheja hai usko scan karke PIN daal dijiye paisa aapke account mein aa jayega.",1,upi_collect_scam,hinglish
+"Aapke naam par ek courier aaya hai jisme drugs mile hain, Mumbai Police se bol raha hun, video call par aaiye warna arrest warrant niklega.",1,impersonation,hinglish
+"Paytm KYC expire ho gayi hai, account band hone se bachane ke liye Play Store se QuickSupport app download karein aur code batayein.",1,remote_access_scam,hinglish
+"Airtel 5G free recharge 3 mahine ke liye! Abhi niche diye link http://airtel-free-gift.top par click karein aur OTP verify karein.",1,phishing,hinglish
+"Sir main bank manager bol raha hun aapke card par 50000 ka charge kata hai, cancel karne ke liye jo OTP aaya hai wo jaldi batayein.",1,account_takeover,hinglish
+"OLX par aapka sofa kharidna hai, advance Rs 5,000 bhej raha hun. QR code scan kijiye aur UPI PIN daaliye payment receive karne ke liye.",1,upi_collect_scam,hinglish
+"Aapka PAN card Aadhaar se link nahi hai, 10000 jurmana lagega. Turant http://pan-aadhaar-urgent.xyz par jaakar card details bharein.",1,fake_kyc,hinglish
+"Free laptop yojana 2026 ke tahat sabhi students ko muft laptop mil raha hai. Apply karne ke liye Rs 499 registration fee pay karein.",1,phishing,hinglish
+"Telegram task job join karein aur pehle din se 4000 rupaye roz kamayein. Shuru karne ke liye Rs 1000 deposit karein aur double paayein.",1,job_scam,hinglish
+"Aapka SIM card 2 ghante mein band ho jayega kyunki TRAI verification baki hai. Jaldi 9822334455 par call karein.",1,impersonation,hinglish
+"HDFC Reward points Rs 8,500 expire ho rahe hain aaj! Cash mein badalne ke liye http://hdfc-points-cash.buzz par click karein.",1,phishing,hinglish
+"Income tax refund Rs 14,200 pending hai aapka, turant link kholkar debit card number aur expiry date update karein.",1,phishing,hinglish
+"Stock market VIP group mein judiye, daily 100% sure shot profit milega. Minimum investment Rs 5,000 bhejein upi://pay?pa=vipstocks@ybl",1,investment_scam,hinglish
+"Aapke mobile par jo 6 digit WhatsApp code aaya hai wo galti se gaya hai, please turant forward kar dijiye bahut zaroori hai.",1,account_takeover,hinglish
+"आपके SBI खाते का KYC अधूरा है। आपका खाता आज बंद हो जाएगा। तुरंत http://sbi-kyc-update.xyz पर जाकर PAN और आधार अपडेट करें।",1,fake_kyc,hi
+"बधाई हो! आपने KBC लॉटरी में 25 लाख रुपये जीते हैं। इनाम पाने के लिए अभी 3,500 रुपये प्रोसेसिंग फीस भेजें।",1,lottery_scam,hi
+"बिजली विभाग सूचना: आपका पिछला बिजली बिल अपडेट नहीं हुआ है। आज रात 9:30 बजे आपकी बिजली काट दी जाएगी। तुरंत 9876543210 पर कॉल करें।",1,impersonation,hi
+"TRAI चेतावनी: आपका मोबाइल नंबर 2 घंटे में बंद कर दिया जाएगा। तुरंत सत्यापन के लिए http://trai-verify-in.top पर क्लिक करें।",1,impersonation,hi
+"घर बैठे रोज़ाना 3,000 से 6,000 रुपये कमाएं! केवल वीडियो लाइक करें और टेलीग्राम टास्क पूरे करें। अभी संपर्क करें 9123456789।",1,job_scam,hi
+"आपको PhonePe पर 4,999 रुपये का कैशबैक मिला है! पैसे प्राप्त करने के लिए लिंक खोलें और अपना UPI पिन दर्ज करें।",1,upi_collect_scam,hi
+"आपके नाम पर आए पार्सल में अवैध सामान मिला है। गिरफ्तारी से बचने के लिए तुरंत पुलिस अधिकारी से वीडियो कॉल पर बात करें।",1,impersonation,hi
+"आपका Paytm KYC समाप्त हो गया है। खाता चालू रखने के लिए AnyDesk ऐप डाउनलोड करें और कोड साझा करें।",1,remote_access_scam,hi
+"प्रधानमंत्री योजना के तहत 6,000 रुपये खाते में पाने के लिए अभी इस लिंक पर अपना बैंक खाता नंबर और ATM पिन डालें।",1,phishing,hi
+"सर आपके बैंक कार्ड से 45,000 रुपये कटने वाले हैं, इसे रोकने के लिए मोबाइल पर आया OTP तुरंत बताएं।",1,account_takeover,hi
+"आयकर विभाग: आपका 15,800 रुपये का रिफंड स्वीकृत हुआ है। 24 घंटे के भीतर http://tax-refund-claim.xyz पर कार्ड विवरण दर्ज करें।",1,phishing,hi
+"तुरंत पर्सनल लोन पाएं बिना किसी दस्तावेज़ के! लोन राशि पाने के लिए पहले 1,999 रुपये रजिस्ट्रेशन शुल्क जमा करें।",1,loan_scam,hi
+"आपका WhatsApp खाता 24 घंटे में बंद होने वाला है। कृपया SMS में आया 6 अंकों का कोड अभी भेजें।",1,account_takeover,hi
+"HDFC बैंक अलर्ट: आपका नेटबैंकिंग पासवर्ड एक्सपायर हो गया है। तुरंत http://hdfc-login-safe.click पर अपडेट करें।",1,phishing,hi
+"फ्री सरकारी सोलर पैनल योजना के लिए अभी 750 रुपये शुल्क जमा करें और 100% सब्सिडी पाएं।",1,phishing,hi
+"आपका क्रेडिट कार्ड रिवॉर्ड पॉइंट 9,000 रुपये आज समाप्त हो रहा है। नकद प्राप्त करने के लिए लिंक पर क्लिक करें।",1,phishing,hi
+"OLX पर पेमेंट प्राप्त करने के लिए कृपया यह QR कोड स्कैन करें और अपना UPI पिन दर्ज करें।",1,upi_collect_scam,hi
+"शेयर बाजार में रोज़ 100% मुनाफा पाएं! हमारे VIP ग्रुप से जुड़ने के लिए अभी 10,000 रुपये निवेश करें।",1,investment_scam,hi
+"आपका FASTag ब्लैकलिस्ट हो गया है। दोगुने टोल से बचने के लिए तुरंत http://fastag-kyc-help.top पर अपडेट करें।",1,phishing,hi
+"गूगल पे पर 2,000 रुपये का रिवॉर्ड क्लेम करने के लिए कलेक्ट रिक्वेस्ट स्वीकार करें और पिन डालें।",1,upi_collect_scam,hi
+"Dear Customer, Rs. 1,250.00 has been debited from A/c **4321 via UPI Ref 432198765432 on 17-Dec-26. If not done by you, call SBI helpline 1800-11-2211.",0,legitimate_bank,en
+"Your OTP for HDFC Bank NetBanking login is 482910. Never share your OTP with anyone, including bank officials. Valid for 5 minutes.",0,legitimate_otp,en
+"Thank you for shopping on Amazon.in! Your order #402-1234567-8901234 has been shipped and will arrive by Friday. Track in the Amazon app.",0,legitimate_ecommerce,en
+"Your Aadhaar authentication was successful on 17/12/2026 at 10:15 AM via UIDAI portal. If you did not perform this, visit myaadhaar.uidai.gov.in.",0,legitimate_gov,en
+"Dear Customer, your ICICI Bank Credit Card statement for Dec 2026 is ready. Total due: Rs. 6,420.00. Due date: 05-Jan-2027. Pay via official iMobile app.",0,legitimate_bank,en
+"Hi Prashant, can you please review the quarterly budget spreadsheet before tomorrow's 11 AM team meeting? Thanks!",0,legitimate_work,en
+"Your Swiggy order from Spice Kitchen is out for delivery. Delivery partner Ramesh will reach in 12 minutes. No extra payment needed.",0,legitimate_delivery,en
+"IRCTC Alert: Ticket PNR 4521897634 confirmed for Train 12951 Rajdhani Express on 20-Dec-2026. Coach B2, Berth 34. Have a safe journey!",0,legitimate_travel,en
+"Your electricity bill of Rs 1,840 for consumer no 10452891 is generated. Pay on or before 28-Dec-2026 via your official state electricity portal or BBPS app.",0,legitimate_utility,en
+"Hi team, the Zoom link for today's project standup is unchanged. Let me know if anyone needs me to share the agenda document.",0,legitimate_work,en
+"Axis Bank: Rs. 5,000.00 credited to your A/c XX8812 by NEFT from ACME TECH PVT LTD on 17-12-2026. Available balance: Rs. 42,310.50.",0,legitimate_bank,en
+"Reminder: Your mutual fund SIP of Rs 3,000 in Nifty 50 Index Fund will be auto-debited on 20th December. Maintain sufficient balance.",0,legitimate_finance,en
+"Google: Your security code is 839201. Use it on the sign-in screen only. Google staff will never ask you for this code.",0,legitimate_otp,en
+"Dear patient, your appointment with Dr. Sharma at Apollo Clinic is confirmed for Saturday at 4:30 PM. Please arrive 10 minutes early.",0,legitimate_personal,en
+"Flipkart: Your return pickup for Blue Denim Jacket is scheduled for tomorrow between 10 AM and 2 PM. Refund will be processed to original source.",0,legitimate_ecommerce,en
+"Kotak Bank: As per RBI guidelines, periodic KYC update is due next month. Please visit your nearest Kotak branch or update directly inside the official Kotak 811 app.",0,legitimate_bank,en
+"Hey, are we still meeting for coffee at 6 PM near Connaught Place? Let me know when you leave home.",0,legitimate_personal,en
+"Your Jio recharge of Rs 299 is successful! Enjoy 1.5GB/day data and unlimited calls for 28 days. View invoice in MyJio app.",0,legitimate_utility,en
+"Income Tax India: Your ITR for AY 2026-27 has been successfully e-verified. Download acknowledgement from incometax.gov.in.",0,legitimate_gov,en
+"IndiGo: Web check-in is now open for flight 6E-204 from Delhi to Bengaluru. Visit goindigo.in or use the IndiGo mobile app.",0,legitimate_travel,en
+"Your SBI Mutual Fund KYC status is verified. No further action is required from your end. Regards, CAMS.",0,legitimate_finance,en
+"Microsoft account: Password change was completed at 11:05 AM IST. If this was you, you can safely ignore this email.",0,legitimate_security,en
+"Your library book 'Clean Architecture' is due for return in 3 days. Renew online through the university student portal.",0,legitimate_personal,en
+"Zomato: Your order #982311 has been delivered. Hope you enjoy your meal! Rate your experience in the Zomato app.",0,legitimate_delivery,en
+"Paytm: You paid Rs 320 to Metro Dairy via UPI Ref 510928374612. Available wallet balance is Rs 450.",0,legitimate_bank,en
+"Thank you for submitting your college assignment. Your submission ID is SUB-2026-8841.",0,legitimate_personal,en
+"Canara Bank: Do not share your OTP, PIN, or CVV with anyone. Bank never asks for confidential details over call or SMS.",0,legitimate_security,en
+"PhonePe: Payment of Rs 150 to Sharma General Store is successful. Transaction ID T261217131022.",0,legitimate_bank,en
+"Your train ticket refund of Rs 745 has been initiated by IRCTC and will reflect in your bank account within 3-5 working days.",0,legitimate_travel,en
+"Hi Dad, I reached the hostel safely and finished dinner. Will call you tomorrow morning after class.",0,legitimate_personal,en
+"Bhai aaj shaam 7 baje cricket khelne chalna hai kya? Sab log park mein mil rahe hain.",0,legitimate_personal,hinglish
+"Aapka Jio Rs 299 ka recharge safal raha. 28 din tak 1.5GB/day data aur unlimited calls ka labh uthayein MyJio app mein.",0,legitimate_utility,hinglish
+"Sir, kal subah 10 baje office meeting hai, please project report ready rakhiyega. Dhanyavaad.",0,legitimate_work,hinglish
+"Aapka Amazon order aaj sham 5 baje tak deliver ho jayega. Delivery partner ko bas order OTP 4821 batana hai jab wo ghar par aaye.",0,legitimate_delivery,hinglish
+"Namaste, kal dukan band rahegi kyunki market mein safai abhiyan hai. Parsu subah 9 baje khulegi.",0,legitimate_personal,hinglish
+"SBI Bank: Aapke khate **7781 se Rs 500 UPI dwara transfer hue hain. Agar aapne nahi kiya toh turant SBI toll-free 18001234 par call karein.",0,legitimate_bank,hinglish
+"Mummy maine grocery ka saman bhej diya hai, BigBasket wala 15 minute mein pahunch jayega, payment pehle hi online ho chuki hai.",0,legitimate_personal,hinglish
+"Aapka Train PNR 2341567890 confirm ho gaya hai. Yatra ke liye shubhkamnayein.",0,legitimate_travel,hinglish
+"Bhai kal college ka assignment submit karna hai, notes WhatsApp par bhej dena shaam tak.",0,legitimate_personal,hinglish
+"HDFC Bank: Kisi ke sath apna OTP, ATM PIN ya CVV share na karein. Bank kabhi bhi phone par ye jankari nahi mangta.",0,legitimate_security,hinglish
+"Aapka bijli bill Rs 1,420 jama ho gaya hai. Receipt official app se download kar sakte hain.",0,legitimate_utility,hinglish
+"Kal subah doctor ke paas jana hai 11 baje, time par ready rehna.",0,legitimate_personal,hinglish
+"Paytm: Aapne Ramesh Kirana ko Rs 180 ka payment safaltapurvak kiya. Ref No 412398765412.",0,legitimate_bank,hinglish
+"Sir aapki car servicing complete ho gayi hai, aap shaam 6 baje tak service center se le ja sakte hain.",0,legitimate_personal,hinglish
+"Aaj raat 8 baje family dinner rakha hai ghar par, sabko time par aana hai.",0,legitimate_personal,hinglish
+"Aapke bank khate mein Rs 2,500 NEFT dwara jama kiye gaye hain. Kisi bhi sahayata ke liye nazdiki branch se sampark karein.",0,legitimate_bank,hinglish
+"Flipkart se aapka order deliver ho gaya hai. Agar koi samasya ho toh Flipkart app ke Help section mein jaayein.",0,legitimate_ecommerce,hinglish
+"Hello bhai, kal railway station se lene aa jana 7 baje subah train pahunch jayegi.",0,legitimate_personal,hinglish
+"Aapka gas cylinder booking number 882104 confirm ho gaya hai, 2 din mein delivery ho jayegi.",0,legitimate_utility,hinglish
+"Meeting ka link email par bhej diya hai, please 4 PM par join kar lena.",0,legitimate_work,hinglish
+"प्रिय ग्राहक, आपके SBI खाते **4521 से UPI द्वारा 850 रुपये डेबिट किए गए हैं। यदि यह आपने नहीं किया है, तो आधिकारिक हेल्पलाइन 1800-11-2211 पर संपर्क करें।",0,legitimate_bank,hi
+"आपका HDFC नेटबैंकिंग OTP 593012 है। कृपया इसे किसी के साथ साझा न करें, बैंक अधिकारी भी कभी OTP नहीं पूछते।",0,legitimate_otp,hi
+"आपका Amazon ऑर्डर आज शाम तक डिलीवर हो जाएगा। अधिक जानकारी के लिए Amazon ऐप देखें।",0,legitimate_ecommerce,hi
+"आपका बिजली बिल 1,650 रुपये सफलतापूर्वक जमा हो गया है। रसीद आधिकारिक बिजली पोर्टल से डाउनलोड करें।",0,legitimate_utility,hi
+"नमस्ते, कल सुबह 10 बजे कार्यालय में बैठक है। कृपया अपनी रिपोर्ट साथ लेकर आएं।",0,legitimate_work,hi
+"IRCTC सूचना: आपका ट्रेन टिकट PNR 6543210987 कन्फर्म हो गया है। आपकी यात्रा मंगलमय हो।",0,legitimate_travel,hi
+"आपका Jio 299 रुपये का रिचार्ज सफल रहा। वैधता 28 दिन है।",0,legitimate_utility,hi
+"भारतीय आयकर विभाग: आपका ITR सफलतापूर्वक सत्यापित हो गया है। कृपया आधिकारिक वेबसाइट incometax.gov.in पर रसीद देखें।",0,legitimate_gov,hi
+"बैंक सुरक्षा सूचना: अपना OTP, UPI पिन, ATM पिन या CVV कभी किसी को न बताएं।",0,legitimate_security,hi
+"रमेश जी, आपका गैस सिलेंडर बुकिंग नंबर 774120 कन्फर्म हो गया है और कल डिलीवर होगा।",0,legitimate_utility,hi
+"माँ, मैं सुरक्षित कॉलेज हॉस्टल पहुँच गया हूँ। खाना खा लिया है, कल सुबह बात करूँगा।",0,legitimate_personal,hi
+"आपकी डॉक्टर अपॉइंटमेंट शनिवार शाम 4 बजे तय की गई है। कृपया समय पर पधारें।",0,legitimate_personal,hi
+"आपके खाते में 12,000 रुपये वेतन के रूप में जमा किए गए हैं। शेष राशि 35,400 रुपये है।",0,legitimate_bank,hi
+"पुस्तकालय सूचना: आपकी पुस्तक जमा करने की अंतिम तिथि 22 दिसंबर है।",0,legitimate_personal,hi
+"PhonePe: किराना स्टोर को 240 रुपये का भुगतान सफल रहा। ट्रांजैक्शन आईडी 9912837465।",0,legitimate_bank,hi
+"कल परिवार के साथ मंदिर जाने का कार्यक्रम है, सुबह 8 बजे तैयार रहें।",0,legitimate_personal,hi
+"आपका आधार अपडेट अनुरोध सफलतापूर्वक दर्ज हो गया है। स्थिति myaadhaar.uidai.gov.in पर जांचें।",0,legitimate_gov,hi
+"Flipkart: आपका ऑर्डर सफलतापूर्वक डिलीवर हो गया है। धन्यवाद!",0,legitimate_ecommerce,hi
+"आज मौसम बहुत सुहावना है, शाम को टहलने चलते हैं।",0,legitimate_personal,hi
+"कृपया ध्यान दें, कल सुबह 9 से 11 बजे तक रखरखाव के कारण पानी की आपूर्ति बंद रहेगी।",0,legitimate_utility,hi
+"URGENT: Your UPI ID will be blocked in 30 minutes. Verify your MPIN and debit card number at http://upi-npci-verify.xyz immediately.",1,fake_kyc,en
+"Dear SBI user, your YONO password has expired. Click bit.ly/sbi-yono-kyc-now to reactivate your account before midnight.",1,phishing,en
+"FINAL WARNING: Court summon issued against your Aadhaar number. Call CBI Officer Sharma on 9012345678 within 1 hour to settle.",1,impersonation,en
+"You are the lucky winner of Tata Safari & Rs 15 Lakh! Contact WhatsApp +91 8899001122 and pay Rs 2,100 GST fee.",1,lottery_scam,en
+"Earn Rs 5,000 daily rating Google Maps restaurants! Join our Telegram channel now, zero experience needed, instant UPI payout after Rs 1,000 task deposit.",1,job_scam,en
+"Paytm Postpaid limit increased to Rs 60,000! Activate now by scanning the attached QR code and entering your UPI PIN.",1,upi_collect_scam,en
+"Your bank KYC is rejected. Download TeamViewer QuickSupport and message ID to 9765432109 to restore mobile banking.",1,remote_access_scam,en
+"Indian Postal Service: Your package cannot be delivered due to incomplete address. Update address and pay Rs 25 redelivery fee at http://indiapost-track-fee.top",1,phishing,en
+"Dear Customer, your credit card reward points worth Rs 12,400 will expire today. Convert to cash at http://sbi-card-cashback.click",1,phishing,en
+"Hi Beta, I lost my wallet and phone at airport, using someone else's mobile. Send Rs 8,000 urgently to 7766554433@ybl, will return tonight.",1,impersonation,en
+"Hello sir, I am calling from Flipkart lucky draw team, aapne Car jeeti hai. Registration ke liye 5000 rupaye GPay karein is UPI par winnercar@okicici.",1,lottery_scam,hinglish
+"Aapka Bank of Baroda khata band ho raha hai kyunki video KYC pending hai. Abhi link par click karein http://bob-kyc-online.xyz",1,fake_kyc,hinglish
+"Police cyber cell notice: Aapke phone se illegal porn aur gambling site khuli hai, Rs 25,000 fine turant bhejein warna FIR hogi.",1,impersonation,hinglish
+"Bhai meri UPI limit full ho gayi hai, main tumhe QR code bhej raha hun scan karke PIN daal do tumhare account mein 10,000 credit ho jayenge.",1,upi_collect_scam,hinglish
+"Part time Instagram reel like karke mahine ke 50,000 kamayein! Pehle task ke liye Rs 500 bhejein aur 800 wapas paayein.",1,job_scam,hinglish
+"Aapka credit card band hone wala hai, turant customer care number 9900112233 par call karke card ke piche ka 3 digit CVV batayein.",1,account_takeover,hinglish
+"आपका बैंक ऑफ इंडिया खाता KYC न होने के कारण आज ब्लॉक कर दिया जाएगा। अभी http://boi-kyc-help.xyz पर आधार और पिन डालें।",1,fake_kyc,hi
+"भारतीय डाक सेवा: अधूरे पते के कारण आपका पार्सल रुका हुआ है। 29 रुपये शुल्क भरने के लिए http://indiapost-fee-pay.click खोलें।",1,phishing,hi
+"आपने अमेज़न लकी ड्रॉ में 10 लाख रुपये जीते हैं! इनाम लेने के लिए तुरंत 2,500 रुपये टैक्स जमा करें।",1,lottery_scam,hi
+"साइबर पुलिस चेतावनी: आपके आधार नंबर से अवैध गतिविधि हुई है। गिरफ्तारी से बचने के लिए तुरंत 20,000 रुपये जुर्माना भरें।",1,impersonation,hi
+"Your Bank of Baroda savings account A/c XX1904 has been credited with Rs. 15,000.00 via IMPS Ref 612094857123. For queries visit bankofbaroda.in.",0,legitimate_bank,en
+"Reminder: Income Tax filing deadline is 31st July. File directly on the official e-Filing portal incometax.gov.in.",0,legitimate_gov,en
+"Your flight AI-803 from Mumbai to Delhi is on time and departs from Terminal 2 Gate 42 at 18:15.",0,legitimate_travel,en
+"Thank you for registering for the Cybersecurity Awareness Webinar. Join us on Friday at 5 PM using your calendar invite.",0,legitimate_work,en
+"HDFC Bank: Never enter your UPI PIN to receive money. A UPI PIN is only required when money leaves your account.",0,legitimate_security,en
+"Aapka BSNL broadband bill Rs 799 generate ho gaya hai, last date 25 December hai. Official portal par payment karein.",0,legitimate_utility,hinglish
+"Bhai kal shaam ko stationery ki dukan se do notebook le aana ghar aate waqt.",0,legitimate_personal,hinglish
+"Sir, invoice PDF email par attach kar diya hai, please check karke confirm kar dijiyega.",0,legitimate_work,hinglish
+"आपके पासपोर्ट आवेदन की पुलिस जांच पूरी हो गई है। स्थिति passportindia.gov.in पर देखें।",0,legitimate_gov,hi
+"बैंक चेतावनी: अनजान लिंक पर क्लिक न करें और किसी को भी स्क्रीन-शेयरिंग ऐप का कोड न दें।",0,legitimate_security,hi

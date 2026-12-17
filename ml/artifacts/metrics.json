@@ -1,0 +1,254 @@
+{
+  "model_type": "TF-IDF (Word 1-2 + CharWB 3-5) + Logistic Regression",
+  "evaluated_at": "2026-12-17T07:58:28.674350+00:00",
+  "dataset": {
+    "total_samples": 170,
+    "scam_samples": 90,
+    "legitimate_samples": 80,
+    "train_samples": 127,
+    "test_samples": 43,
+    "languages": {
+      "en": 75,
+      "hinglish": 49,
+      "hi": 46
+    },
+    "categories": {
+      "phishing": 21,
+      "legitimate_personal": 19,
+      "impersonation": 18,
+      "legitimate_bank": 13,
+      "upi_collect_scam": 11,
+      "legitimate_utility": 10,
+      "fake_kyc": 10,
+      "lottery_scam": 7,
+      "job_scam": 7,
+      "legitimate_work": 7,
+      "legitimate_security": 6,
+      "legitimate_gov": 6,
+      "account_takeover": 6,
+      "legitimate_travel": 6,
+      "legitimate_ecommerce": 5,
+      "investment_scam": 4,
+      "remote_access_scam": 4,
+      "legitimate_delivery": 3,
+      "legitimate_otp": 3,
+      "loan_scam": 2,
+      "legitimate_finance": 2
+    }
+  },
+  "holdout_metrics": {
+    "accuracy": 0.8372,
+    "precision": 0.8333,
+    "recall": 0.8696,
+    "f1_score": 0.8511,
+    "roc_auc": 0.9283,
+    "confusion_matrix": {
+      "matrix": [
+        [
+          16,
+          4
+        ],
+        [
+          3,
+          20
+        ]
+      ],
+      "tn": 16,
+      "fp": 4,
+      "fn": 3,
+      "tp": 20
+    }
+  },
+  "cross_validation_5fold": {
+    "mean_f1": 0.9183,
+    "std_f1": 0.0377,
+    "fold_f1_scores": [
+      0.9444,
+      0.8649,
+      0.8947,
+      0.973,
+      0.9143
+    ]
+  },
+  "per_language_holdout": {
+    "en": {
+      "samples": 23,
+      "accuracy": 0.8696,
+      "f1_score": 0.8966
+    },
+    "hi": {
+      "samples": 11,
+      "accuracy": 0.9091,
+      "f1_score": 0.8889
+    },
+    "hinglish": {
+      "samples": 9,
+      "accuracy": 0.6667,
+      "f1_score": 0.6667
+    }
+  },
+  "top_scam_indicators": [
+    {
+      "feature": "__url__",
+      "weight": 0.7569
+    },
+    {
+      "feature": "\u0915 \u0932\u093f\u090f",
+      "weight": 0.5543
+    },
+    {
+      "feature": "\u0932\u093f\u090f",
+      "weight": 0.5543
+    },
+    {
+      "feature": "\u0915\u0930",
+      "weight": 0.5292
+    },
+    {
+      "feature": "fee",
+      "weight": 0.3723
+    },
+    {
+      "feature": "\u0924\u0941\u0930\u0902\u0924",
+      "weight": 0.3703
+    },
+    {
+      "feature": "kyc",
+      "weight": 0.3615
+    },
+    {
+      "feature": "to",
+      "weight": 0.3507
+    },
+    {
+      "feature": "card",
+      "weight": 0.3455
+    },
+    {
+      "feature": "and",
+      "weight": 0.3262
+    },
+    {
+      "feature": "click",
+      "weight": 0.3223
+    },
+    {
+      "feature": "pay __amount__",
+      "weight": 0.3095
+    },
+    {
+      "feature": "000",
+      "weight": 0.3094
+    },
+    {
+      "feature": "code",
+      "weight": 0.3082
+    },
+    {
+      "feature": "ke liye",
+      "weight": 0.3038
+    },
+    {
+      "feature": "liye",
+      "weight": 0.3038
+    },
+    {
+      "feature": "at __url__",
+      "weight": 0.3001
+    },
+    {
+      "feature": "be",
+      "weight": 0.2935
+    },
+    {
+      "feature": "__amount__",
+      "weight": 0.2923
+    },
+    {
+      "feature": "pay",
+      "weight": 0.2861
+    }
+  ],
+  "top_safe_indicators": [
+    {
+      "feature": "__num__",
+      "weight": -0.5355
+    },
+    {
+      "feature": "for",
+      "weight": -0.436
+    },
+    {
+      "feature": "is",
+      "weight": -0.3631
+    },
+    {
+      "feature": "in",
+      "weight": -0.3359
+    },
+    {
+      "feature": "baje",
+      "weight": -0.3302
+    },
+    {
+      "feature": "from",
+      "weight": -0.3274
+    },
+    {
+      "feature": "\u0939",
+      "weight": -0.3176
+    },
+    {
+      "feature": "kal",
+      "weight": -0.3001
+    },
+    {
+      "feature": "app",
+      "weight": -0.2942
+    },
+    {
+      "feature": "ref",
+      "weight": -0.2921
+    },
+    {
+      "feature": "28",
+      "weight": -0.2585
+    },
+    {
+      "feature": "\u0938\u092b\u0932\u0924\u093e\u092a\u0942\u0930\u094d\u0935\u0915",
+      "weight": -0.2559
+    },
+    {
+      "feature": "shaam",
+      "weight": -0.2516
+    },
+    {
+      "feature": "tak",
+      "weight": -0.2515
+    },
+    {
+      "feature": "ka",
+      "weight": -0.2482
+    },
+    {
+      "feature": "official",
+      "weight": -0.2452
+    },
+    {
+      "feature": "gov in",
+      "weight": -0.2351
+    },
+    {
+      "feature": "gov",
+      "weight": -0.2351
+    },
+    {
+      "feature": "irctc",
+      "weight": -0.2323
+    },
+    {
+      "feature": "please",
+      "weight": -0.2233
+    }
+  ]
+}

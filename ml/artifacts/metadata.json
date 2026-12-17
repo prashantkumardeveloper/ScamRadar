@@ -1,0 +1,15 @@
+{
+  "model_name": "scamradar-tfidf-logreg",
+  "version": "1.0.0",
+  "trained_at": "2026-12-17T07:58:28.674350+00:00",
+  "languages": [
+    "en",
+    "hi",
+    "hinglish"
+  ],
+  "labels": {
+    "0": "Legitimate",
+    "1": "Scam"
+  },
+  "limitations": "Baseline statistical classifier trained on curated multilingual examples. Must be combined with rule, URL, and UPI checks; novel or adversarial scams may evade detection."
+}
