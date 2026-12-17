@@ -1,0 +1,25 @@
+{
+  "feed_name": "ScamRadar Curated Phishing & Scam Domain Feed",
+  "version": "2026-12",
+  "domains": [
+    {"domain": "sbi-kyc-update.xyz", "category": "fake_kyc", "source": "ScamRadar Curated Feed"},
+    {"domain": "sbi-kyc-fast.xyz", "category": "fake_kyc", "source": "ScamRadar Curated Feed"},
+    {"domain": "hdfc-verify-kyc.top", "category": "fake_kyc", "source": "ScamRadar Curated Feed"},
+    {"domain": "hdfc-points-cash.buzz", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "hdfc-login-safe.click", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "icici-cancel-tx.tk", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "trai-support-help.click", "category": "impersonation", "source": "ScamRadar Curated Feed"},
+    {"domain": "trai-verify-in.top", "category": "impersonation", "source": "ScamRadar Curated Feed"},
+    {"domain": "phonepe-reward-claim.buzz", "category": "upi_collect_scam", "source": "ScamRadar Curated Feed"},
+    {"domain": "incometax-refund-in.xyz", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "tax-refund-claim.xyz", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "pmkisan-bonus-claim.xyz", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "fastag-nhai-update.click", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "fastag-kyc-help.top", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "indiapost-track-fee.top", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "upi-npci-verify.xyz", "category": "fake_kyc", "source": "ScamRadar Curated Feed"},
+    {"domain": "pan-aadhaar-urgent.xyz", "category": "fake_kyc", "source": "ScamRadar Curated Feed"},
+    {"domain": "jio-free-offer.xyz", "category": "phishing", "source": "ScamRadar Curated Feed"},
+    {"domain": "airtel-free-gift.top", "category": "phishing", "source": "ScamRadar Curated Feed"}
+  ]
+}
