@@ -1,0 +1,45 @@
+# Dependencies & Virtual Environments
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Next.js & Build Outputs
+frontend/.next/
+frontend/out/
+frontend/build/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & Secrets (NEVER COMMIT)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env*
+backend/.env*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+
+# Local databases & runtime logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
